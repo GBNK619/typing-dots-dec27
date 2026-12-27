@@ -49,3 +49,5 @@ MAKEFUN_OUTPUT_DIR=/tmp/output bun run main.ts
 A 132-character one-liner about reheating tea twice while typing dots vanish,
 leaving the writer to wonder whether the deleted reply was a love confession
 or a bullet-pointed restraining order.
+
+Validated locally before submission.
